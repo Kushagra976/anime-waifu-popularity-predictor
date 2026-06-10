@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+
+scikit-learn
+xgboost
+
+requests
+
+flask
+
+dill
+
+python-dotenv
+
+-e .
